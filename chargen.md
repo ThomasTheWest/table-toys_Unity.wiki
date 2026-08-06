@@ -9,7 +9,7 @@ The character model is exported with a half-body armature and every possible pie
 It's important that the exported mesh has strong naming standards on its segments to prevent any confusion when setting up the outfits script.
 
 ### Outfits script
-The different elements of the character model are sorted into prefabs that correspond to different outfits. A single selectable outfit could include several separate components. 
+The Outfit script handles the setup of dividing up the character rig. Different elements of the character model are sorted into prefabs that correspond to various outfits (heads and torsos). A single selectable outfit could include several separate components. 
 This means that the Chargen script has limited need to mess with unwieldy prefabs, and simply uses functions to swap outfits. 
 
 ### Chargen script
